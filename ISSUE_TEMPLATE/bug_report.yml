@@ -1,0 +1,52 @@
+name: Bug Report
+description: Report a reproducible build, firmware, kernel, or rescue issue
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please strip real device MAC addresses, serial numbers, SSH private keys, and vendor firmware backups before posting logs.
+  - type: input
+    id: board
+    attributes:
+      label: Board ID and PCB revision
+      placeholder: e.g. cm311-5-mv033v02 (MV033V02, 2 GiB LPDDR4, 8 GB eMMC)
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected component
+      options:
+        - bsp (build / packaging / scripts)
+        - u-boot
+        - trusted-firmware-a (BL31 / 8051 PMOC)
+        - linux (kernel / drivers / DTS)
+        - rescue (RAM diagnostic / flash guard)
+        - rootfs (Debian assembly / overlays)
+        - documentation
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Commit SHA or release tag
+      placeholder: e.g. v0.1.0 or commit SHA from build-provenance.json
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Command run or boot procedure
+        2. Observed behavior
+        3. Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs (serial console / dmesg / build output)
+      description: Paste concise, sanitized logs.
+      render: text

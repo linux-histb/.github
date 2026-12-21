@@ -1,0 +1,39 @@
+name: Board Support Proposal
+description: Propose support for a HiSilicon or Goke arm64 board revision
+labels: ["board-support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Only physically verified board revisions are listed under Supported Hardware. New profiles start as `maturity = "experimental"` with `flash_enabled = false`. See [boards/README.md](https://github.com/linux-histb/bsp/blob/main/boards/README.md).
+  - type: input
+    id: hardware
+    attributes:
+      label: Vendor, model, and exact PCB silkscreen revision
+      placeholder: e.g. Vendor Model (PCB REV)
+    validations:
+      required: true
+  - type: input
+    id: soc
+    attributes:
+      label: SoC and memory/storage population
+      placeholder: e.g. GK6323V100C, 2 GiB LPDDR4, 8 GB eMMC
+    validations:
+      required: true
+  - type: checkboxes
+    id: readiness
+    attributes:
+      label: Hardware verification readiness
+      options:
+        - label: I have physical access to this board revision for testing
+          required: true
+        - label: I have a working UART serial console and an off-device eMMC backup
+        - label: I understand vendor binaries and unit identifiers must not be uploaded to Git
+          required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Hardware details and boot layout notes
+      description: Mention partition layout, Ethernet/Wi-Fi/Bluetooth chips, IR remote protocol, LEDs, and any stock DTS observations (sanitized).
+    validations:
+      required: true
