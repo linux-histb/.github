@@ -44,6 +44,7 @@ make uboot
 | BOARD | 设备 | SoC | 文档 |
 | --- | --- | --- | --- |
 | `cm311-5-mv033v02` | [China Mobile CM311-5 ZG (MV033V02)](https://github.com/linux-histb/bsp/blob/main/boards/cmcc/cm311-5-mv033v02/README.md) | [GK6323V100C](https://github.com/linux-histb/bsp/blob/main/boards/goke/gk6323v100c/README.md) | [原厂安卓首次迁移指南](https://github.com/linux-histb/bsp/blob/main/boards/cmcc/cm311-5-mv033v02/docs/migration.md) |
+| `e900v20d-mbg01` | [Skyworth E900V20D (5800-2AMBG01)](https://github.com/linux-histb/bsp/blob/main/boards/skyworth/e900v20d-mbg01/README.md) | [GK6323V100C](https://github.com/linux-histb/bsp/blob/main/boards/goke/gk6323v100c/README.md) | [原厂安卓首次迁移指南](https://github.com/linux-histb/bsp/blob/main/boards/skyworth/e900v20d-mbg01/docs/migration.md) |
 
 仅列出经过物理实机验证的硬件版本。
 
@@ -59,7 +60,7 @@ make uboot
 
 ## 文档、社区与参与贡献
 
-- [BSP 中文总览](https://github.com/linux-histb/bsp/blob/main/README.zh-CN.md) · [BSP English Guide](https://github.com/linux-histb/bsp#readme) · [CM311-5 ZG 首次迁移指南](https://github.com/linux-histb/bsp/blob/main/boards/cmcc/cm311-5-mv033v02/docs/migration.md)
+- [BSP 中文总览](https://github.com/linux-histb/bsp/blob/main/README.zh-CN.md) · [BSP English Guide](https://github.com/linux-histb/bsp#readme) · [CM311-5 ZG 首次迁移指南](https://github.com/linux-histb/bsp/blob/main/boards/cmcc/cm311-5-mv033v02/docs/migration.md) · [E900V20D MBG01 首次迁移指南](https://github.com/linux-histb/bsp/blob/main/boards/skyworth/e900v20d-mbg01/docs/migration.md)
 - [Board profiles](https://github.com/linux-histb/bsp/blob/main/boards/README.md) · [RAM rescue](https://github.com/linux-histb/bsp/blob/main/rescue/README.md) · [Debian root filesystem](https://github.com/linux-histb/bsp/blob/main/rootfs/README.md)
 - [社区讨论 (Discussions)](https://github.com/linux-histb/bsp/discussions) · [Contributing guide](https://github.com/linux-histb/bsp/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/linux-histb/.github/blob/main/SECURITY.md)
 

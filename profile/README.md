@@ -47,6 +47,7 @@ The [GK6323V100C driver guide](https://github.com/linux-histb/bsp/blob/main/boar
 | BOARD | Device | SoC | Guides |
 | --- | --- | --- | --- |
 | `cm311-5-mv033v02` | [China Mobile CM311-5 ZG (MV033V02)](https://github.com/linux-histb/bsp/blob/main/boards/cmcc/cm311-5-mv033v02/README.md) | [GK6323V100C](https://github.com/linux-histb/bsp/blob/main/boards/goke/gk6323v100c/README.md) | [First-time migration](https://github.com/linux-histb/bsp/blob/main/boards/cmcc/cm311-5-mv033v02/docs/migration.md) |
+| `e900v20d-mbg01` | [Skyworth E900V20D (5800-2AMBG01)](https://github.com/linux-histb/bsp/blob/main/boards/skyworth/e900v20d-mbg01/README.md) | [GK6323V100C](https://github.com/linux-histb/bsp/blob/main/boards/goke/gk6323v100c/README.md) | [First-time migration](https://github.com/linux-histb/bsp/blob/main/boards/skyworth/e900v20d-mbg01/docs/migration.md) |
 
 Only physically verified board revisions are listed.
 
@@ -62,7 +63,7 @@ Only physically verified board revisions are listed.
 
 ## Documentation, community, and contributing
 
-- [BSP build guide](https://github.com/linux-histb/bsp#readme) · [First-time Android migration (CM311-5 ZG)](https://github.com/linux-histb/bsp/blob/main/boards/cmcc/cm311-5-mv033v02/docs/migration.md)
+- [BSP build guide](https://github.com/linux-histb/bsp#readme) · [First-time Android migration (CM311-5 ZG)](https://github.com/linux-histb/bsp/blob/main/boards/cmcc/cm311-5-mv033v02/docs/migration.md) · [First-time Android migration (E900V20D MBG01)](https://github.com/linux-histb/bsp/blob/main/boards/skyworth/e900v20d-mbg01/docs/migration.md)
 - [Board profiles](https://github.com/linux-histb/bsp/blob/main/boards/README.md) · [RAM rescue](https://github.com/linux-histb/bsp/blob/main/rescue/README.md) · [Debian root filesystem](https://github.com/linux-histb/bsp/blob/main/rootfs/README.md)
 - [Discussions](https://github.com/linux-histb/bsp/discussions) · [Contributing guide](https://github.com/linux-histb/bsp/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/linux-histb/.github/blob/main/SECURITY.md)
 
